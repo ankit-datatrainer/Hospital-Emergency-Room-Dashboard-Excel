@@ -1,47 +1,33 @@
-# 🏥 Hospital Emergency Room Dashboard
+# Hospital Emergency Room Dashboard
 
 ![Hospital Emergency Room Dashboard](assets/dashboard.png)
 
-A monthly Excel dashboard built from real (anonymized) hospital ER data — patient counts, wait times, satisfaction scores, admission status, gender split, age groups, and department-wise load, all on one clean screen.
+So this is a small dashboard I built in Excel using some ER (emergency room) data. Nothing fancy, just wanted a quick way to look at monthly patient numbers, wait times, satisfaction scores, and which departments are getting the most load, without digging through raw rows every time.
 
-I basically wanted to see, at a glance, how the ER is performing month by month — is the wait time going up, are we admitting more people than we're turning away, which department is getting hammered, that kind of stuff. So I pulled the raw data into Excel, cleaned it up, and built this interactive dashboard on top of it.
+Everything on it updates when you click a month on the left side, so you can flip through Jan to Dec and see how things change.
 
-## 📊 What's inside
+### Files in here
 
-- **`Hospital Emergency Room Data.csv`** — the raw dataset (patient ID, admission date, gender, age, race, department referral, admission flag, satisfaction score, wait time).
-- **`Hospital Emergency Room Dashboard Excel.xlsx`** — the actual Excel file with the dashboard, slicers, and all the formulas.
-- **`Hospital Emergency Room Dashboard Excel.pdf`** — a snapshot of the dashboard as a PDF, so you can view it without opening Excel.
-- **`assets/dashboard.png`** — a cropped image of the dashboard (the one at the top of this README).
+<img src="https://api.iconify.design/mdi/file-delimited-outline.svg?color=%232f6fed" width="16" height="16" align="top"> `Hospital Emergency Room Data.csv` - the raw data, straight from the source. Patient id, age, gender, department, wait time, all of it.
 
-## 🔍 What you can see on the dashboard
+<img src="https://api.iconify.design/mdi/microsoft-excel.svg?color=%232f6fed" width="16" height="16" align="top"> `Hospital Emergency Room Dashboard Excel.xlsx` - the actual Excel file with the dashboard, slicers and pivot tables built in.
 
-- **Month slicer** — jump between Jan–Dec and everything else updates instantly.
-- **Key numbers up top** — total patients, average wait time, and patient satisfaction score, each with a little trend sparkline.
-- **Patient Attend Status** (pie chart) — how many patients were seen on time vs. delayed.
-- **Gender Wise Analysis** (donut chart) — male vs. female patient split.
-- **Admission Status table** — admitted vs. not admitted, with percentages and progress bars.
-- **No. of Patient by Age Group** (bar chart) — which age brackets are showing up most.
-- **No. of Patient by Department** (horizontal bars) — where the patient load is actually concentrated (spoiler: General Practice and "None" dominate).
+<img src="https://api.iconify.design/mdi/file-pdf-box.svg?color=%232f6fed" width="16" height="16" align="top"> `Hospital Emergency Room Dashboard Excel.pdf` - same dashboard, exported as a PDF in case someone doesn't have Excel open.
 
-## 🛠️ How it was made
+<img src="https://api.iconify.design/mdi/image-outline.svg?color=%232f6fed" width="16" height="16" align="top"> `assets/dashboard.png` - the image you see up top, cropped and ready to drop anywhere.
 
-1. Started with the raw CSV export of ER visits.
-2. Cleaned it up in Excel — fixed blank satisfaction scores, standardized date formats, etc.
-3. Built pivot tables for each metric (admission status, gender, age buckets, department).
-4. Wired everything to a single **Month** slicer so the whole dashboard reacts to one filter.
-5. Styled it to look like a proper report — dark navy theme, card-based layout, consistent color coding (blue = primary, orange = secondary).
+### What's actually on it
 
-## 🚀 How to use it
+It's got the total patient count, average wait time and satisfaction score up top with little sparkline trends. Below that there's a pie chart for on-time vs delayed patients, a donut for male/female split, a table showing admitted vs not admitted, a bar chart breaking patients down by age group, and a horizontal bar chart showing which department gets hit the hardest (turns out General Practice and walk-ins with no specific department make up most of it).
 
-- Open `Hospital Emergency Room Dashboard Excel.xlsx` in Excel, click a month in the slicer, and watch the whole dashboard update.
-- Don't have Excel handy? Just open the PDF for a static view, or check the image at the top of this file.
-- Want to reuse the raw data for your own analysis? Grab the CSV — it's the untouched source data.
+### How I built it
 
-## 📌 Notes
+Started with the CSV, cleaned up the messy bits in Excel (some blank satisfaction scores, inconsistent date formats), then built pivot tables for each chart. All of them are connected to one month slicer so the whole thing moves together when you filter. Colors are just navy blue and orange to keep it easy on the eyes and not too busy.
 
-- This is sample/demo hospital data — not real patient records — so feel free to poke around and experiment with it.
-- The dashboard is currently filtered to **June** in the screenshot/PDF — swap the slicer in Excel to see any other month.
+### Using it
 
----
+Open the xlsx file, click around the month list on the left, and everything reacts. If you just want to see what it looks like without opening Excel, the PDF or the PNG image both work fine.
 
-Made with Excel, a bit of patience, and way too many pivot tables. If you spot something worth improving, PRs are welcome.
+Right now it's showing June's data in the screenshot, but you can pick any month once you open the actual file.
+
+Just a heads up, this is sample data, not real patient records, so feel free to mess around with it or reuse the file for your own practice.
